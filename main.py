@@ -1,4 +1,10 @@
-"""Write the entry text to /output/entry.txt."""
+"""Write the entry text to /output/entry.txt.
+
+Craft note: the letter validates the shame first, then offers one
+portable rule (slow down when money moves), and closes with company
+rather than advice. The entry text is fixed; this module only checks
+its length and writes it out unchanged.
+"""
 
 import os
 from pathlib import Path
